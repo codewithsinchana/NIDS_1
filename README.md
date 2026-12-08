@@ -1,4 +1,4 @@
-# Network Intrusion Detection System (NIDS)
+# Network Intrusion Detection System (NIDS)  
 
 A web-based Network Intrusion Detection System designed to monitor network activity, identify suspicious behaviour, generate security alerts, and provide a centralized dashboard for security monitoring.
 
