@@ -25,7 +25,7 @@ The current implementation uses simulated network traffic to demonstrate detecti
 - **Settings Management:** Allows users to configure dashboard refresh intervals and notification preferences.
 - **Email Testing:** Includes an SMTP test-email feature when email settings are configured.
 
-## Technologies Used
+## Technologies Used  
 
 | Technology | Purpose |
 |---|---|
