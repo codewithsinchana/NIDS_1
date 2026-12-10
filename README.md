@@ -2,7 +2,7 @@
 
 A web-based Network Intrusion Detection System designed to monitor network activity, identify suspicious behaviour, generate security alerts, and provide a centralized dashboard for security monitoring.
 
-## Overview 
+## Overview   
  
 The Network Intrusion Detection System (NIDS) is a Flask-based cybersecurity project that demonstrates how suspicious network activities and common attack patterns can be identified through rule-based detection. 
 
