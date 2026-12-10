@@ -17,7 +17,7 @@ The current implementation uses simulated network traffic to demonstrate detecti
 - **Attack Simulation:** Supports simulated Port Scanning, DDoS, Brute Force, SQL Injection, and XSS scenarios.
 - **Alert Management:** Displays detected events with severity levels such as Critical, High, Medium, and Low.
 - **IP Blocking Management:** Maintains a simulated blocked IP address list.
-- **Detection Rules:** Allows administrators to enable or disable detection rules.
+- **Detection Rules:** Allows administrators to enable or disable detection rules. 
 - **Traffic Visualization:** Displays traffic statistics using interactive charts.
 - **Security Reports:** Provides report generation and CSV export functionality.
 - **User Authentication:** Supports login and role-based access.
