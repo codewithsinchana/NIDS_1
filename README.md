@@ -11,7 +11,7 @@ It provides an interactive dashboard where users can monitor security alerts, vi
 The current implementation uses simulated network traffic to demonstrate detection and monitoring functionality. It is intended for educational and demonstration purposes.
 
 ## Features   
-
+   
 - **Security Dashboard:** Displays security statistics, attack distribution, traffic trends , and recent alerts. 
 - **Intrusion Detection:** Demonstrates detection of common attack patterns. 
 - **Attack Simulation:** Supports simulated Port Scanning, DDoS, Brute Force, SQL Injection, and XSS scenarios.
